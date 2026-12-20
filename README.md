@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Hassan 👋
 
-<!--
-**hassanrahawan-hash/hassanrahawan-hash** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science student (2nd year) at the Egyptian Chinese University, passionate about **Artificial Intelligence and Machine Learning**. I have a solid foundation in C++ and OOP, and I'm currently building my Python and ML skills.
 
-Here are some ideas to get you started:
+## 🛠️ Skills
+- **Languages:** C++, Python (learning)
+- **Concepts:** Object-Oriented Programming, Problem Solving, Digital Logic Design
+- **Hardware:** Arduino, Hardware-Software Integration
+- **Tools:** Git, GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Projects
+- **Smart Medication Dispenser for Elderly**: Arduino-based dispensing and reminder system (hardware + software)
+- **Payroll Management System**: C++ application using OOP (employee records, salary computation, reporting)
+- **Tic-Tac-Toe Game**: Console game in C++, built as a team project
+
+## 📚 Currently Learning
+- Python (NumPy, Pandas, Matplotlib)
+- Machine Learning fundamentals (scikit-learn)
+- Git & GitHub workflow
+
+## 🎯 Goals
+- Build and publish ML projects on GitHub
+- Compete on Kaggle
+- Land an internship in AI / Data Science
+
+## 📫 Contact
+- Email: hassanrahawan@gmail.com
